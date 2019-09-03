@@ -115,7 +115,7 @@ Return all tickets to all accounts.
 
 ##### Parameters
 
-`QUANTITY|TAG` - integer block number, or the string `"latest"`, `"earliest"` or `"pending"`, see the [default block parameter](#the-default-block-parameter)
+`QUANTITY|TAG` - integer block number, or the string `"latest"`, `"earliest"` or `"pending"`.
 
 ```js
 params: [
@@ -166,7 +166,7 @@ Return all tickets of this address.
 ##### Parameters
 
 1. `DATA`, address - The address for the account.
-2. `QUANTITY|TAG` - integer block number, or the string `"latest"`, `"earliest"` or `"pending"`, see the [default block parameter](#the-default-block-parameter)
+2. `QUANTITY|TAG` - integer block number, or the string `"latest"`, `"earliest"` or `"pending"`.
 
 ```js
 params: [
@@ -210,7 +210,7 @@ Return the total number of all addresses.
 
 ##### Parameters
 
-`QUANTITY|TAG` - integer block number, or the string `"latest"`, `"earliest"` or `"pending"`, see the [default block parameter](#the-default-block-parameter)
+`QUANTITY|TAG` - integer block number, or the string `"latest"`, `"earliest"` or `"pending"`.
 
 ```js
 params: [
@@ -244,7 +244,7 @@ Return the total number of tickets by address.
 ##### Parameters
 
 1. `DATA`, 20 Bytes - The address for the account.
-2. `QUANTITY|TAG` - integer block number, or the string `"latest"`, `"earliest"` or `"pending"`, see the [default block parameter](#the-default-block-parameter)
+2. `QUANTITY|TAG` - integer block number, or the string `"latest"`, `"earliest"` or `"pending"`.
 
 ```js
 params: [
@@ -423,7 +423,7 @@ Return time locked balance of assetID.
 
 1. `String|Number`, assetID - The hash of the asset.
 2. `String|Number`, address - The address for the account.
-3. `QUANTITY|TAG` - integer block number, or the string `"latest"`, `"earliest"` or `"pending"`, see the [default block parameter](#the-default-block-parameter)
+3. `QUANTITY|TAG` - integer block number, or the string `"latest"`, `"earliest"` or `"pending"`.
 
 
 ```js
@@ -468,7 +468,7 @@ Return all time lock balances.
 ##### Parameters
 
 1. `DATA`, 20 Bytes - The address for the account.
-2. `QUANTITY|TAG` - integer block number, or the string `"latest"`, `"earliest"` or `"pending"`, see the [default block parameter](#the-default-block-parameter)
+2. `QUANTITY|TAG` - integer block number, or the string `"latest"`, `"earliest"` or `"pending"`.
 
 ```js
 params: [{
@@ -694,7 +694,7 @@ Get all assets balances of account.
 ##### Parameters
 
 1. `String|Number`, address - The address for the account.
-2. `QUANTITY|TAG` - integer block number, or the string `"latest"`, `"earliest"` or `"pending"`, see the [default block parameter](#the-default-block-parameter)
+2. `QUANTITY|TAG` - integer block number, or the string `"latest"`, `"earliest"` or `"pending"`.
 
 
 ```js
@@ -768,7 +768,7 @@ Get notation of account.
 ##### Parameters
 
 1. `DATA`, 20 Bytes - The address for the account.
-2. `QUANTITY|TAG` - integer block number, or the string `"latest"`, `"earliest"` or `"pending"`, see the [default block parameter](#the-default-block-parameter)
+2. `QUANTITY|TAG` - integer block number, or the string `"latest"`, `"earliest"` or `"pending"`.
 
 ```js
 params: [
