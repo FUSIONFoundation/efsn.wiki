@@ -12,6 +12,13 @@ See the [JavaScript API](https://fusionapi.readthedocs.io/) for more.
 
 ## JSON-RPC Endpoint
 
+Online RPC service:
+
+Testnet: https://testnet.fsn.dev/api
+
+Mainnet: https://fsn.dev/api
+
+
 Default JSON-RPC endpoints:
 
 | Client | URL |
