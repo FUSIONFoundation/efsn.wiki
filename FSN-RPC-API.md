@@ -22,7 +22,7 @@ Default JSON-RPC endpoints:
 
 | Client | URL |
 |-------|:------------:|
-| Go |http://localhost:32659 | 
+| Go |http://localhost:9000 | 
 
 
 You can start the HTTP JSON-RPC with the `--rpc` flag
