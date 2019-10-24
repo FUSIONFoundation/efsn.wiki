@@ -9,7 +9,7 @@ FUSION is an inclusive public blockchain that provides the infrastructure and ar
 
 ## Wiki Navigation
 
-- [DCRM Yellow Paper](https://github.com/FUSIONFoundation/Whitepaper/blob/master/DCRM%20Yellow%20Paper.pdf)
+- [DCRM Yellow Paper](https://github.com/FUSIONFoundation/Documentation/blob/master/DCRM%20Yellow%20Paper.pdf)
 - [Staking](https://www.fusion.org/community/staking)
 - [Block Explorer](https://blocks.fusionnetwork.io/)
 - [Web wallet](https://www.myfusionwallet.com/)
