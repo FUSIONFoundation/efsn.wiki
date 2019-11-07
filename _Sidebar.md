@@ -1,3 +1,4 @@
 - [[Home]]
 - [[FSN-RPC-API]]
 - [[Deploy-private-chain]]
+- [[Wallet-development-guide]]
