@@ -26,7 +26,7 @@ binaries will be in generated in `./build/bin` directory
 5. start bootnode
 ```
 # bootnode.key is the file generated in the above step (step 4).
-# you can change port number 40407 to others if conflict with other program
+# we can change port number 40407 to others if conflict with other program
 ./build/bin/bootnode -nodekey bootnode.key -addr :40407 > bootnode.address 2>&1 &
 ```
 
@@ -39,7 +39,7 @@ cat bootnode.address
 
 `INFO [11-07|17:05:37.719] UDP listener up  self=enode://9237f5d9144f170817dc01a236fc31340e9b793fe62760aae89c9b1d91cb4033988dfca75642453399ed751f3dec2accff489540b26486e2633019b0cbdd5593@[::]:40407`
 
-the bootnode's address is enode://...@[::]:40407, you should replace `[::]` with `127.0.0.1`.  
+the bootnode's address is enode://...@[::]:40407, we should replace `[::]` with `127.0.0.1`.  
 for the above example, the final bootnode's address is  
 `enode://9237f5d9144f170817dc01a236fc31340e9b793fe62760aae89c9b1d91cb4033988dfca75642453399ed751f3dec2accff489540b26486e2633019b0cbdd5593@127.0.0.1:40407`
 
@@ -57,18 +57,18 @@ bootnode's address is required for multiple nodes to communicate with each other
 
 Note for options:
 
-1. you should use your own bootnode address in option `--bootnodes <YOUR-BOOTNODE-ADDRESS>`  
-2. you can change `--port --rpcport --wsport` these port numbers if it conflicts with other program.  
-3. you can also change your datadir name in option `--datadir <YOUR-DATA-DIR>`, block chain data will store in this directory.  
-4. you should specify your own account address to unlock option `--unlock <YOUR-ACCOUNT-ADDRSS>`  
-5. you should specify you own password file path to password option `--password <YOUR_PASSWORD-FILE>`  
-6. if you want to mining, you should specify `--mine` option  
-7. if you want to auto buy ticket, you should specify `--autobt` option  
+1. we should use your own bootnode address in option `--bootnodes <YOUR-BOOTNODE-ADDRESS>`  
+2. we can change `--port --rpcport --wsport` these port numbers if it conflicts with other program.  
+3. we can also change your datadir name in option `--datadir <YOUR-DATA-DIR>`, block chain data will store in this directory.  
+4. we should specify your own account address to unlock option `--unlock <YOUR-ACCOUNT-ADDRSS>`  
+5. we should specify you own password file path to password option `--password <YOUR_PASSWORD-FILE>`  
+6. if we want to mining, we should specify `--mine` option  
+7. if we want to auto buy ticket, we should specify `--autobt` option  
 
 ------
 
 8. check your node state
-you can attach to any running node, and execute commands in the concole
+we can attach to any running node, and execute commands in the concole
 ```
 ./build/bin/efsn attach node1/efsn.ipc
 
@@ -84,8 +84,41 @@ personal.unlockAccount(eth.coinbase, null, 0)
 miner.start()
 ```
 
+9 connect nodes manually
+
+sometimes nodes can not connect with each other (even though bootnode is running)  
+for this situation, we can connect them manually use the following way,  
+for example, we'll connect node1 with node2 manually.  
+1. firstly, we should know the node info of node2.  
+we can do like this:  
+```
+./build/bin/efsn attach node2/efsn.ipc
+
+admin.nodeInfo.enode
+```
+we will get result like the following format:  "enode://90629a1c849c22249562f7c15f156e6a821fb4db6822c3c62c79f56f77edcfd8bbf7d8eedb9bd66c2c2314ea74684e8d0353ecbb3a592b97a4c2e6e9af248ed9@[::]:12342"  
+we should replace `[::]` with `127.0.0.1`, so the final node info of node2 is:  
+"enode://90629a1c849c22249562f7c15f156e6a821fb4db6822c3c62c79f56f77edcfd8bbf7d8eedb9bd66c2c2314ea74684e8d0353ecbb3a592b97a4c2e6e9af248ed9@127.0.0.1:12342" 
+ 
+2. then we can add peer of node2  
+we can do like this:  
+```
+./build/bin/efsn attach node1/efsn.ipc
+
+admin.addPeer("enode://90629a1c849c22249562f7c15f156e6a821fb4db6822c3c62c79f56f77edcfd8bbf7d8eedb9bd66c2c2314ea74684e8d0353ecbb3a592b97a4c2e6e9af248ed9@127.0.0.1:12342")
+```
+
+3. check peers of my node  
+we can do like this:  
+```
+./build/bin/efsn attach node1/efsn.ipc
+
+admin.peers
+```
+if connect succsessfuly, the peers would contain node2 now. that means node1 and node2 is connected now. they can communicate through p2p protocol now.
+
 ------
-additinal:
+additional:
 
 * generate new account
 ```
