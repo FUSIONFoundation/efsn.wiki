@@ -2,3 +2,4 @@
 - [[FSN-RPC-API]]
 - [[Deploy-private-chain]]
 - [[Wallet-development-guide]]
+- [[Deploy-smart-contract-using-truffle]]
