@@ -68,7 +68,7 @@ We should unlock at least two accounts to make transactions:
 
 ### b) modify `truffle-config.js`
 
-add `development` in `networks`, please ensure the host, port and network_id is same to our private chain.
+add `development` in `networks`, please ensure the host, port and network_id is same to our private chain. The fusion private chain network id is 55555, testnet is 46688, mainnet is 32659.
 
 ```js
 development: {
