@@ -45,9 +45,9 @@ start Fusion private chain with RPC port 12001
 In our example, we should have at least three accounts:
 
 ```txt
-accounts[0]:  coinbase for mining
-accounts[1]: deposit timelock and asset to  contract, test `receiveAsset`method
-accounts[2]: withdraw timelock or asset from contract, test `sendAsset`method
+accounts[0]:  coinbase for mining, and contract creator
+accounts[1]: deposit timelock and asset from this account to  contract, test `receiveAsset`method
+accounts[2]: withdraw timelock or asset from contract to this account, test `sendAsset`method
 ```
 
 If not, we can create some new accounts:
