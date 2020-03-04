@@ -15,7 +15,7 @@ then we install `remix-ide` through source code:
 ```sh
 git clone https://github.com/ethereum/remix-ide.git
 cd remix-ide
-git co -b v0.9.4 v0.9.4
+git checkout -b v0.9.4 v0.9.4
 ```
 
  Because solc's version may be too higher, we need modify it to a lower version. We choose `v0.5.12` here, but `v0.5.4` is most tested.
