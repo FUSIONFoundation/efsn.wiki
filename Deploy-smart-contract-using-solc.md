@@ -3,7 +3,8 @@
 ## 1. Install solc
 
 ```sh
-npm install -g solc
+# the latest version may not support
+npm install -g solc@0.5.10
 ```
 
 ## 2. Add contract file
