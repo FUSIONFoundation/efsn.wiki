@@ -1,16 +1,12 @@
 # FSN staking guide
 
-This document mainly describes how to deploy FSN node and staking.
-
-## Deploy FSN node
-
 FSN node supports two deployment methods:
 
 1. one-click deployment via docker image. docker image address: https://hub.docker.com/u/fusionnetwork
 
 2. source code compilation and deployment
 
-### 1. Docker deployment
+## 1. Docker deployment
 
 Run the command on a Linux system:
 
@@ -18,19 +14,19 @@ Run the command on a Linux system:
 
 If you select miner during the deployment process, you need to enter the keystore file content and password. For details, please refer to: https://fusionnetworks.zendesk.com/hc/en-us/categories/360001967614-Staking-On-Fusion-MainNet
 
-### 2. Compile source code
+## 2. Source code deployment
 
-1. Synchronize code
+### 1. Synchronize code
 
 `git clone https://github.com/FUSIONFoundation/efsn.git`
 
-2. Compile the source (golang > 1.11):
+### 2. Compile the source code(golang > 1.11):
 
 `cd efsn && make efsn`
 
 ### 3. Config mining account
 
-#### 1. Create account:
+#### Create account:
 `./build/bin/efsn account new --datadir nodedata`
 
 Logs:
@@ -43,7 +39,7 @@ Address: {157422629cbda982ff38afa87d20b2d8a23a0785}
 ```
 If you also have an account, you can copy the account keystore file to `nodedata/keystore/`.
 
-#### 2. Config the password file:
+#### Config the password file:
 `echo "yourpassword" > password.txt`
 
 ```
@@ -58,7 +54,7 @@ If you also have an account, you can copy the account keystore file to `nodedata
 2 directories, 3 files
 ```
 
-### 4. Run mining node 
+## 4. Run mining node 
 
 `nohup ./build/bin/efsn --datadir ./nodedata/ --mine --autobt --unlock 0x157422629cbda982ff38afa87d20b2d8a23a0785 --password password.txt &`
 
