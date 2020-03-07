@@ -1,5 +1,8 @@
 - [[Home]]
+- [[efsn-staking-guide]]
 - [[FSN-RPC-API]]
 - [[Deploy-private-chain]]
 - [[Wallet-development-guide]]
 - [[Deploy-smart-contract-using-truffle]]
+- [[Deploy-smart-contract-using-remix]]
+- [[Deploy-smart-contract-using-solc]]
