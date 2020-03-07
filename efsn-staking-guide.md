@@ -4,7 +4,7 @@ FSN node supports two deployment methods:
 
 1. one-click deployment via docker image. docker image address: https://hub.docker.com/u/fusionnetwork
 
-2. source code compilation and deployment
+2. source code compilation and deployment https://github.com/FUSIONFoundation/efsn
 
 ## 1. Docker deployment
 
