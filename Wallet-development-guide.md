@@ -70,7 +70,7 @@ It is suggested that the number of blocks to confirm a deposit should be more th
 
 Sending withdrawal transactions can use ethereum compatible withdrawal codes. After the transaction is signed offline, it is sent to the FSN node RPC interface through the [sendrawtransaction](https://github.com/ethereum/wiki/wiki/JSON-RPC#eth_sendrawtransaction) interface.
 
-When transaction is signed, FSN mainet chainid=32659, testnet chainid=3
+When transaction is signed, FSN mainet chainid=32659, testnet chainid=46688
 
 ### Dev community
 If you have development problems, please join the development community: https://fsn.dev/group/
